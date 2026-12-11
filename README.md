@@ -1,20 +1,26 @@
 # Hola, soy Miguel Clavijo 👋
 
-**Desarrollador full-stack y consultor de BI** en Cartago, Valle del Cauca 🇨🇴.
-Estudio Ingeniería de Sistemas en la UNAD y construyo software a la medida para empresas reales: nómina, gestión inmobiliaria y sitios web con panel de administración.
+**Desarrollador full-stack y consultor de BI** en Cartago, Valle del Cauca, Colombia.
+Estudio Ingeniería de Sistemas en la UNAD y construyo software a la medida para empresas reales.
 
 Vengo del mundo de las **exportaciones de café**, así que entiendo la operación del negocio, no solo el código.
 
 ---
 
-### 🚀 Proyectos destacados
+### 💡 Qué hago
 
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| **Gestión de Nóminas MC** · [nominasmc.com](https://nominasmc.com) | SaaS de nómina colombiana: quincenas, primas, cesantías, liquidaciones y desprendibles para empleados. En producción. | Next.js · TypeScript · Firebase |
-| **Espacio & Estilo Inmobiliaria** | Sistema de información para gestión inmobiliaria (proyecto de grado UNAD), validado por la gerencia de la empresa. | Node.js · Express · Firestore · Cloud Run |
-| **Talento Nacional Media Group** | Web a medida para agencia de actores en Bogotá, con panel para que el cliente gestione perfiles sin tocar el diseño. | Next.js · Firebase |
-| **Dashboard EUDR** | Evaluación de cumplimiento EUDR (deforestación UE) para fincas cafeteras. | Power BI · SQL |
+- **Sistemas web a la medida**: aplicaciones con login, roles y panel de administración para digitalizar procesos que hoy viven en Excel.
+- **Sitios web con autogestión**: páginas corporativas donde el cliente actualiza su contenido sin tocar el diseño.
+- **Business Intelligence**: dashboards en Power BI, modelos de datos y reportes para la toma de decisiones.
+- **Automatización**: scripts y pruebas automatizadas (Python, Selenium) para ahorrar tiempo en tareas repetitivas.
+- **Infraestructura TI y nube**: despliegue en Firebase y Google Cloud, dominios y soporte tecnológico para empresas.
+
+---
+
+### 🚀 Producto propio
+
+**Gestión de Nóminas MC** · [nominasmc.com](https://nominasmc.com)
+Software de nómina colombiana en la nube: quincenas, primas, cesantías, liquidaciones y desprendibles para los empleados.
 
 ---
 
@@ -39,5 +45,5 @@ Vengo del mundo de las **exportaciones de café**, así que entiendo la operaci�
 ¿Necesitas un sistema a la medida o un dashboard para tu empresa? Escríbeme.
 
 - 🌐 [nominasmc.com](https://nominasmc.com)
-- 💼 LinkedIn: (https://www.linkedin.com/in/lmiguelclavijo/)
-- ✉️ _tu-correo-aquí: miguelc.prog@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/lmiguelclavijo/)
+- ✉️ [miguelc.prog@gmail.com](mailto:miguelc.prog@gmail.com)
